@@ -1,0 +1,15 @@
+{
+  "name": "OSAT計算",
+  "short_name": "OSAT",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ff0000",
+  "theme_color": "#ffc300",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
